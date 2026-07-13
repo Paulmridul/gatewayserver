@@ -49,6 +49,11 @@
 		</dependency>
 
 		<dependency>
+			<groupId>org.springframework.cloud</groupId>
+			<artifactId>spring-cloud-starter-circuitbreaker-reactor-resilience4j</artifactId>
+		</dependency>
+
+		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-devtools</artifactId>
 			<scope>runtime</scope>
@@ -89,7 +94,7 @@
 				<version>3.5.1</version>
 				<configuration>
 					<to>
-						<image>paulmridul/${project.artifactId}:s9</image>
+						<image>paulmridul/${project.artifactId}:s10</image>
 					</to>
 				</configuration>
 			</plugin>

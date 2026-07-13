@@ -36,3 +36,20 @@ logging:
       easybytes:
         gatewayserver: DEBUG
 
+resilience4j:
+  timelimiter:
+    configs:
+        default:
+            timeoutDuration: 5s
+  circuitbreaker:
+    configs:
+      default:
+        registerHealthIndicator: true
+        slidingWindowSize: 10
+        permittedNumberOfCallsInHalfOpenState: 2
+        waitDurationInOpenState: 10000
+        failureRateThreshold: 50
+
+
+
+
