@@ -37,10 +37,6 @@ logging:
         gatewayserver: DEBUG
 
 resilience4j:
-  timelimiter:
-    configs:
-        default:
-            timeoutDuration: 5s
   circuitbreaker:
     configs:
       default:
@@ -49,6 +45,7 @@ resilience4j:
         permittedNumberOfCallsInHalfOpenState: 2
         waitDurationInOpenState: 10000
         failureRateThreshold: 50
+
 
 
 
